@@ -28,3 +28,12 @@ $('propose').addEventListener('click',()=>showAgent(agent.propose($('action').va
 function resolve(approved){const pending=agent.snapshot().pending;if(pending)showAgent(agent.resolve(pending.id,approved));}
 $('approve').addEventListener('click',()=>resolve(true));$('decline').addEventListener('click',()=>resolve(false));$('reset').addEventListener('click',()=>{agent=createAgent();showAgent();});
 showAgent();
+
+// Motion is decorative: content remains visible when JavaScript or animation is unavailable.
+const motion=window.matchMedia('(prefers-reduced-motion: reduce)');
+if(!motion.matches && 'IntersectionObserver' in window){
+  const reveal=new IntersectionObserver(entries=>{
+    for(const entry of entries){if(entry.isIntersecting){entry.target.classList.add('scroll-revealed');reveal.unobserve(entry.target);}}
+  },{threshold:0.13});
+  document.querySelectorAll('.module, main aside').forEach(el=>reveal.observe(el));
+}
