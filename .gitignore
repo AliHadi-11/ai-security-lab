@@ -1,0 +1,13 @@
+.env
+.env.*
+node_modules/
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.gguf
+*.log
+.DS_Store
