@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src data:; img-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="description" content="An interactive, local-first defensive AI security learning lab.">
-<title>AI Security Lab | Defensive AI Engineering</title><link rel="stylesheet" href="styles.css">
+<title>AI Security Lab | Defensive AI Engineering</title><link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body><div class="scroll-progress" aria-hidden="true"></div>
 <header><div class="top"><a class="brand" href="#">◆ AI<span>SEC</span> LAB</a><span class="pill">LOCAL · NO API KEY</span></div>
@@ -14,5 +14,5 @@
 <section class="module" id="model"><div class="heading"><span class="num">02</span><div><p class="eyebrow">ARTIFACT INTEGRITY</p><h2>AI Model File Scanner</h2></div></div><p>Inspect a file locally, up to 16 MiB. Compute SHA-256 and check its declared format. No model is loaded, executed or uploaded.</p><label for="file">Choose a model artifact</label><input id="file" type="file"><label for="hash">Expected SHA-256 (optional, from a trusted source)</label><input id="hash" type="text" maxlength="64" placeholder="64 hexadecimal characters" spellcheck="false" autocomplete="off"><div class="actions"><button id="scan">Inspect file</button><button class="secondary" id="sample">Inspect synthetic example</button></div><div id="model-result" class="result" aria-live="polite">No file inspected. A matching hash or valid header does not prove a model is safe.</div></section>
 <section class="module" id="agent"><div class="heading"><span class="num">03</span><div><p class="eyebrow">LEAST PRIVILEGE</p><h2>Secure AI Agent</h2></div></div><p>A simulated agent proposes actions. The policy decides if it can proceed; writes require a fresh approval. No real external action is possible.</p><label for="action">Request a simulated action</label><select id="action"></select><div class="actions"><button id="propose">Submit request</button><button id="approve" class="secondary" disabled>Approve</button><button id="decline" class="secondary" disabled>Decline</button></div><div id="agent-result" class="result" aria-live="polite">No requests yet.</div><div id="audit" class="audit" aria-label="Audit log"></div><button id="reset" class="secondary">Clear simulation</button></section>
 <aside><strong>Privacy by design.</strong> Files and outputs stay in this tab. This is a bounded educational lab, not a production AI security scanner, vulnerability certification, or live AI service.</aside></main>
-<footer>AI SECURITY LAB · Defensive learning · <a href="https://github.com/AliHadi-11/ai-security-lab">Source on GitHub</a></footer><script type="module" src="app.mjs"></script>
+<footer>AI SECURITY LAB · Defensive learning · <a href="https://github.com/AliHadi-11/ai-security-lab">Source on GitHub</a></footer><script type="module" src="app.mjs?v=2"></script>
 </body></html>
